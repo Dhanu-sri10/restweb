@@ -60,19 +60,25 @@ python -m http.server 8000
 
 ### HOME PAGE
 
-![Home Page](home.png)
+## OUTPUT:
+
+## OUTPUT:
+
+### HOME PAGE
+
+![Home Page](output/home.png)
 
 ### MENU PAGE
 
-![Menu Page](menu.png)
+![Menu Page](output/menu.png)
 
 ### SERVICES PAGE
 
-![Services Page](services.png)
+![Services Page](output/services.png)
 
 ### CONTACT PAGE
 
-![Contact Page](contact.png)
+![Contact Page](output/contact.png)
 
 ## LIVE WEBSITE:
 
